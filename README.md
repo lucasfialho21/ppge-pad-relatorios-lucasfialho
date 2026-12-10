@@ -14,6 +14,8 @@ notebook com as respostas e saídas
 - `relatorio-05-ciclos-for.ipynb`.
 - `relatorio-06-conjuntos.ipynb`.
 - `relatorio-07-dicionarios.ipynb`.
+- `relatorio-08-strings.ipynb`.
+- `relatorio-09-funcoes.ipynb`.
 
 ## Como visualizar
 Abra o notebook diretamente no GitHub ou baixe o arquivo e execute no seu IDE de preferência.
